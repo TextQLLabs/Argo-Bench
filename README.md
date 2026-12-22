@@ -1,5 +1,7 @@
 # Argo-Bench
 
+**[Accepted at ICLR 2027](#citation)** · **[Paper](https://arxiv.org/abs/2610.02122)**
+
 Argo-Bench measures whether an agent can do real operations work on an enterprise data
 warehouse: investigate, compute, and then **act**. The warehouse is a simulated New York City
 food-delivery company, exported in Oracle E-Business Suite form. The 209 questions range from
@@ -247,6 +249,21 @@ the same business areas (v1.4); several answer keys and graders were corrected; 
 the questions to the rebuilt warehouse, re-drawing the entities and figures they name from it.
 `vd-f2-quotes-priced-off-another-storefront` is not in v1.5: on the rebuilt warehouse no
 storefront's quotes are priced off another's, so the question has nothing to find.
+
+## Citation
+
+If you use Argo-Bench or the released warehouse, please cite the paper, to appear at ICLR 2027:
+
+```bibtex
+@inproceedings{tomitsuka2026argobench,
+  title     = {Argo-Bench: Evaluating Data Agents on Enterprise-Scale Workflows},
+  author    = {Tomitsuka, Gabriel and Raayatsanati, Arman and Xing, Emma and Gand, Duke and Ma, Joseph J},
+  booktitle = {The Fifteenth International Conference on Learning Representations},
+  year      = {2027},
+  note      = {To appear},
+  url       = {https://arxiv.org/abs/2610.02122}
+}
+```
 
 ## License
 
